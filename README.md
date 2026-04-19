@@ -59,4 +59,8 @@ If you want to learn more about building native executables, please consult <htt
 
 Easily start your REST Web Services
 
-[Related guide section...](https://quarkus.io/guides/getting-started-reactive#reactive-jax-rs-resources)
+[Related guide section...](https://quarkus.io/guides/getting-started-reactive#reactive-jax-rs-resources)   
+
+Create file .env and put your gigachat key in .env (in project root):
+GIGACHAT_AUTH_KEY=your_auth_key_here  
+and in src/main/resources/application.properties add quarkus.langchain4j.openai.api-key=${GIGACHAT_AUTH_KEY}  
